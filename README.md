@@ -1,1 +1,1 @@
-# Wallapaper-gen
+# Wallapaper-Generator
